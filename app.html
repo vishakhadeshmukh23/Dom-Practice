@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Attribute Methods Demo</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 20px;
+    }
+    button {
+      margin: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2 id="heading" data-role="user">Hello Vishakha 👋</h2>
+
+  <button onclick="checkAttribute()">Check Attribute</button>
+  <button onclick="getAttributeValue()">Get Attribute</button>
+  <button onclick="setAttributeValue()">Set Attribute</button>
+
+  <p id="output" style="margin-top: 20px; font-weight: bold;"></p>
+
+  <script>
+    const heading = document.getElementById("heading");
+    const output = document.getElementById("output");
+
+    function checkAttribute() {
+      if (heading.hasAttribute("data-role")) {
+        output.textContent = "✅ Attribute 'data-role' exists!";
+      } else {
+        output.textContent = "❌ Attribute 'data-role' does NOT exist!";
+      }
+    }
+
+    function getAttributeValue() {
+      let value = heading.getAttribute("data-role");
+      output.textContent = "📥 Value of 'data-role': " + value;
+    }
+
+    function setAttributeValue() {
+      heading.setAttribute("data-role", "admin");
+      output.textContent = "✅ 'data-role' updated to 'admin'.";
+    }
+  </script>
+
+</body>
+</html>

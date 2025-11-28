@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <style>
+         header{
+            text-align: center;
+            padding: 80px;
+            gap: 40px;
+        }
+        main{
+            text-align: center;
+        }
+
+       
+    </style>  -->
+</head>
+<body>
+
+    <!-- <button class="btn1">cleacked me</button>
+
+    
+    
+    <script>
+        const btn1 = document.querySelector(".btn1");
+     btn1.addEventListener("mousedown", () => {
+  btn1.style.backgroundColor = "gray";
+}); -->
+
+
+
+    <!-- <input type="text" id="message"> -->
+
+    <!-- <button onclick="scrollToBox()">Go to box</button>
+    <div id="box">
+        <h2>This is the Box!</h2>
+    </div> -->
+
+
+
+
+    <!-- <input type="number" id="name" placeholder="Enter your name"> -->
+
+
+
+<!-- 
+    <header>
+        <nav>
+            <a href="#HOME">HOME</a>
+            <a href="#ABOUT">ABOUT</a>
+            <a href="#CONTECT">CONTECT</a>
+        </nav>
+    </header>
+    <main id="content">
+        <h1>HashChange event demo</h1>
+        <p>Click the linkes above to change the contect</p>
+    </main>   -->
+
+
+
+    <script>
+        // let textBox = document.getElementById('message');
+        // textBox.addEventListener('keydown', (event) => {
+        //     console.log(`key=${event.key},code=${event.code}`);
+
+        // });
+   
+
+        // let textBox = document.getElementById("message");
+        // textBox.addEventListener("keydown", (e)=>{
+        //    console.log(`${e.key}, ${e.code}`);
+           
+        // });
+
+        // textBox.addEventListener("keypress", (e)=>{
+        //     console.log(`e.key`);
+        // });
+
+        // textBox.addEventListener("keyup", (e)=>{
+        //     console.log(`e.key`);
+            
+        // });
+
+
+
+
+        // function scrollToBox(){
+        //     const box = document.getElementById("box");
+        //     box.scrollIntoView();
+        // }    
+
+
+
+        // const nameInput = document.getElementById("name");
+        // nameInput.addEventListener("blur", ()=>{
+        //      console.log("Input field focused!");
+        //      nameInput.style.backgroundColor = "";
+
+        // });
+       
+
+
+        const updateContent = () => {
+  const content = document.getElementById('content');
+  const hash = window.location.hash.substring(1); // Remove the '#' from the hash
+
+  switch (hash) {
+    case 'home':
+      content.innerHTML = `
+          <h1>Home</h1>
+          <p>Welcome to the home page.</p>
+        `;
+      break;
+    case 'about':
+      content.innerHTML = `
+          <h1>About</h1>
+          <p>Learn more about us on this page.</p>
+        `;
+      break;
+    case 'contact':
+      content.innerHTML = `
+          <h1>Contact</h1>
+          <p>Get in touch with us.</p>
+        `;
+      break;
+  }
+};
+
+// Event listener for hashchange
+window.addEventListener('hashchange', updateContent);
+
+
+        
+      
+    </script>
+</body>
+</html>

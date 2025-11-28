@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <form action="myForm">
+        <label for="label">Name:</label>
+        <input type="text" id="name">
+
+        <label for="label2">Gmail:</label>
+        <input type="text" id="Gmail">
+
+         <button type="submit">Submit</button>
+    </form>
+   
+    <p id="errorMsg" style="color: red;"></p> -->
+
+<form>
+
+      <label><input type="radio" name="color" value="red">red</label>
+      <label><input type="radio" name="color" value="green">green</label>
+      <label><input type="radio" name="color" value="yellow">yellow</label>
+      <label><input type="radio" name="color" value="pink">pink</label>
+
+      <button type="button" onclick="fremWork()">Submit</button>
+
+    </form>
+
+    <script>
+//         document.getElementById("myform").addEventListener("submit", function(event){
+//             event.preventDefault();
+
+//             const name = document.getElementById("name").value.trim();
+//             const email = document.getElementById("email").value.trim();
+//             const errorMsg = document.getElementById("errorMsg");
+
+//             if(name === "" || email === ""){
+//                 errorMsg.textContent = "please fill in all fields";
+//                 return;
+//             }
+//             const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+//               if (!email.match(emailPattern)) {
+//              errorMsg.textContent = "Please enter a valid email address.";
+//              return;
+//   }
+//   errorMsg.textContent = "";
+//   alert("Form submitted successfully");
+//   document.getElementById("myForm").reset();
+//         });
+
+
+                ////JavaScript Radio Button
+
+function fremWork(){
+    let radios = document.getElementsByName("color");
+    for(let i = 0; i < radios.length; i++){
+        if(radios[i].checked){
+            alert(radios[i].value);
+            break;
+        }
+
+    }
+}
+    </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+/* #message{
+    display: none;
+} */
+
+/* 
+#targetText{
+    margin-top: 10px;
+    font-weight: bold;
+} */
+
+#userInput{
+    margin-left: 40%;
+    margin-top: 100px;
+}
+button{
+    margin-left: 40%;
+    margin-top: 10px;
+}

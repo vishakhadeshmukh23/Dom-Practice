@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sibling Demo</title>
+</head>
+<body>
+
+  <h2>Heading</h2>
+  <p id="para">This is a paragraph.</p>
+  <button id="checkBtn">Check Siblings</button>
+
+  <script>
+    // Paragraph element ko select kar rahe hain
+    let para = document.getElementById("para");
+
+    // Button click hone par sibling check hoga
+    document.getElementById("checkBtn").addEventListener("click", () => {
+      let prev = para.previousElementSibling;
+      let next = para.nextElementSibling;
+
+      // Console aur alert dono me output
+      console.log("Previous Sibling:", prev);
+      console.log("Next Sibling:", next);
+
+      alert("Previous Sibling Tag: " + (prev ? prev.tagName : "None") +
+            "\nNext Sibling Tag: " + (next ? next.tagName : "None"));
+    });
+  </script>
+
+</body>
+</html>
